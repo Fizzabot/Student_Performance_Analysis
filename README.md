@@ -4,7 +4,8 @@
 Name: Fizza Mumtaz
 Course: Programming for AI
 
-## Project Description by Branch A
+
+## Project Description by Branch A and Branch B
 This project analyzes student exam performance using Python, Pandas, Matplotlib, and Seaborn.
 
 ## Dataset
